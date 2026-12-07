@@ -19,6 +19,6 @@ I care about things that are easy to install, easy to read on a phone screen, an
 
 ## Right now
 
-- Tomato Autoscript 4.0, with VLESS REALITY on port 443
+- Tomato Autoscript 4.4, with VLESS REALITY on port 443
 - Tomato Tunnel 1.7.9 for OpenWrt: SSH, SlowDNS and Xray in one LuCI app, steadier on boot and when streaming
 - luci-theme-lofi, a calm LuCI theme that is easy to read on a phone
