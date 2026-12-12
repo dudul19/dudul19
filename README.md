@@ -19,5 +19,5 @@ I care about things that are easy to install, easy to read on a phone screen, an
 
 ## Right now
 
-- Tomato Autoscript 4.4, adding speed limit every account
+- Tomato Autoscript 4.4 multi protocols VPN, adding speed limit every account
 - Tomato Tunnel 1.8.2 for OpenWrt: SSH, SlowDNS, ZiVPN and Xray in one LuCI app, with simple rules
