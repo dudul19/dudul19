@@ -20,4 +20,4 @@ I care about things that are easy to install, easy to read on a phone screen, an
 ## Right now
 
 - Tomato Autoscript 4.4, adding speed limit every account
-- Tomato Tunnel 1.7.9 for OpenWrt: SSH, SlowDNS and Xray in one LuCI app, steadier when streaming
+- Tomato Tunnel 1.8.2 for OpenWrt: SSH, SlowDNS and Xray in one LuCI app, with simple rules
